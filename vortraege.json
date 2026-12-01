@@ -1,0 +1,650 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "مقدمة   باب ما جاء في خلق رسول الله جـ1",
+  "video_id": "53OQiYxkAMw",
+  "dauer_s": 2881,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "باب ما جاء في خلق رسول الله جـ2",
+  "video_id": "WyNAiiX9RfA",
+  "dauer_s": 2723,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "باب ما جاء في خاتم النبوة و في شَعْرهِ جـ1",
+  "video_id": "vRGVDS4OOK0",
+  "dauer_s": 2886,
+  "datei": "vortraege/003-1.md",
+  "rohdaten": "rohdaten/003-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "باب ما جاء في خاتم النبوة و في شَعْرهِ جـ2",
+  "video_id": "aWK_n1WYBEo",
+  "dauer_s": 2485,
+  "datei": "vortraege/004-2.md",
+  "rohdaten": "rohdaten/004-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "باب ما جاء في لباس رسول الله و في خُفِّه جـ1",
+  "video_id": "0B3LjpBHerU",
+  "dauer_s": 2444,
+  "datei": "vortraege/005-1.md",
+  "rohdaten": "rohdaten/005-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "باب ما جاء في لباس رسول الله و في خُفِّه جـ2",
+  "video_id": "2RI6vOEWrmM",
+  "dauer_s": 2197,
+  "datei": "vortraege/006-2.md",
+  "rohdaten": "rohdaten/006-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "باب ما جاء في نعل رسول الله وفي خاتمه جـ1",
+  "video_id": "FQw7D91-g-Q",
+  "dauer_s": 2242,
+  "datei": "vortraege/007-1.md",
+  "rohdaten": "rohdaten/007-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "باب ما جاء في نعل رسول الله وفي خاتمه جـ2",
+  "video_id": "ehCGo5Qv6B4",
+  "dauer_s": 2152,
+  "datei": "vortraege/008-2.md",
+  "rohdaten": "rohdaten/008-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "باب ما جاء في أن النبي عليه الصلاة والسلام كان يتختم في يمينه",
+  "video_id": "1dRAr3E6NUo",
+  "dauer_s": 2949,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "باب ما جاء في صفة سيف رسول الله صلى الله عليه وسلم",
+  "video_id": "zrKKwRRystw",
+  "dauer_s": 3421,
+  "datei": "vortraege/010-vortrag.md",
+  "rohdaten": "rohdaten/010-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "باب ما جاء في صفة درع و مِغْفَر رسول الله",
+  "video_id": "Ule6Ged5obI",
+  "dauer_s": 4000,
+  "datei": "vortraege/011-vortrag.md",
+  "rohdaten": "rohdaten/011-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "باب ما جاء في عمامة النبي و صفة إزاره عليه الصلاة والسلام جـ1",
+  "video_id": "onEM0xS6JOQ",
+  "dauer_s": 2311,
+  "datei": "vortraege/012-1.md",
+  "rohdaten": "rohdaten/012-1.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "باب ما جاء في عمامة النبي و صفة إزاره عليه الصلاة والسلام جـ2",
+  "video_id": "gIkHeqAqAuI",
+  "dauer_s": 2301,
+  "datei": "vortraege/013-2.md",
+  "rohdaten": "rohdaten/013-2.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "باب ما جاء في مشية و تقنع رسول الله صلى الله عليه وسلم",
+  "video_id": "xwPR4FvjD2k",
+  "dauer_s": 588,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "باب ما جاء في جلسة و تكأة و صفة أكل رسول الله صلى الله عليه وسلم",
+  "video_id": "KDNltv8YlOs",
+  "dauer_s": 3813,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "باب ما جاء في صفة خبز رسول الله و في إدامه جـ1",
+  "video_id": "IR9_qRFD0fw",
+  "dauer_s": 3530,
+  "datei": "vortraege/016-1.md",
+  "rohdaten": "rohdaten/016-1.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "باب ما جاء في صفة خبز رسول الله و في إدامه جـ2",
+  "video_id": "NwOr8A1xqNk",
+  "dauer_s": 3939,
+  "datei": "vortraege/017-2.md",
+  "rohdaten": "rohdaten/017-2.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "باب ما جاء في صفة خبز رسول الله و في إدامه جـ3",
+  "video_id": "QeO2qbySaJc",
+  "dauer_s": 3516,
+  "datei": "vortraege/018-3.md",
+  "rohdaten": "rohdaten/018-3.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "باب ما جاء في صفة وضوء رسول الله عند الطعام وفي قوله قبل الأكل وبعده",
+  "video_id": "0m315gAOgfA",
+  "dauer_s": 3749,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "باب ما جاء في قدح رسول الله و صفة فاكهته و شرابه",
+  "video_id": "WVR8l9u9Lz4",
+  "dauer_s": 3416,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "باب ما جاء في صفة شرب رسول الله و في تعطر رسول الله",
+  "video_id": "lsbYiB7iT4M",
+  "dauer_s": 3104,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "باب كيف كان كلام رسول الله و في ضحكه",
+  "video_id": "3yWTovR_3Do",
+  "dauer_s": 2448,
+  "datei": "vortraege/022-vortrag.md",
+  "rohdaten": "rohdaten/022-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "باب ما جاء في صفة مزاح رسول الله صلى الله عليه وسلم",
+  "video_id": "TwL36Leo630",
+  "dauer_s": 2267,
+  "datei": "vortraege/023-vortrag.md",
+  "rohdaten": "rohdaten/023-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "باب ما جاء في صفة كلام رسول الله في الشِّعْر جـ1",
+  "video_id": "mZb7DZ6I5Ak",
+  "dauer_s": 1959,
+  "datei": "vortraege/024-1.md",
+  "rohdaten": "rohdaten/024-1.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "باب ما جاء في صفة كلام رسول الله في الشِّعْر جـ2",
+  "video_id": "fBqbwZI2Aig",
+  "dauer_s": 1938,
+  "datei": "vortraege/025-2.md",
+  "rohdaten": "rohdaten/025-2.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "باب ما جاء في صفة كلام رسول الله في الشِّعْر جـ3",
+  "video_id": "nkL5sp8f9oM",
+  "dauer_s": 1876,
+  "datei": "vortraege/026-3.md",
+  "rohdaten": "rohdaten/026-3.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "باب ما جاء في صفة كلام رسول الله في الشِّعْر جـ4",
+  "video_id": "I--Dorm1o5o",
+  "dauer_s": 2639,
+  "datei": "vortraege/027-4.md",
+  "rohdaten": "rohdaten/027-4.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "باب ما جاء في صفة كلام رسول الله في السمر وحديث أم زرع جـ1",
+  "video_id": "iCQGPCSHfd8",
+  "dauer_s": 1952,
+  "datei": "vortraege/028-1.md",
+  "rohdaten": "rohdaten/028-1.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "باب حديث أم زرع جـ2",
+  "video_id": "63TePlK29CY",
+  "dauer_s": 2158,
+  "datei": "vortraege/029-2.md",
+  "rohdaten": "rohdaten/029-2.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "باب ما جاء في صفة نوم رسول الله صلى الله وعليه وسلم",
+  "video_id": "qcGpteUZkxc",
+  "dauer_s": 2601,
+  "datei": "vortraege/030-vortrag.md",
+  "rohdaten": "rohdaten/030-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "باب ما جاء في عبادة رسول الله صلى الله عليه وسلم جـ1",
+  "video_id": "o0Le7k9qGbg",
+  "dauer_s": 2726,
+  "datei": "vortraege/031-1.md",
+  "rohdaten": "rohdaten/031-1.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "باب ما جاء في عبادة رسول الله صلى الله عليه وسلم جـ2",
+  "video_id": "azP65p5cNsY",
+  "dauer_s": 2742,
+  "datei": "vortraege/032-2.md",
+  "rohdaten": "rohdaten/032-2.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "باب ما جاء في عبادة رسول الله صلى الله عليه وسلم جـ3",
+  "video_id": "hT2aAw-L5bE",
+  "dauer_s": 2744,
+  "datei": "vortraege/033-3.md",
+  "rohdaten": "rohdaten/033-3.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "باب ما جاء في عبادة رسول الله صلى الله عليه وسلم جـ4",
+  "video_id": "KCbllrqBqh4",
+  "dauer_s": 1507,
+  "datei": "vortraege/034-4.md",
+  "rohdaten": "rohdaten/034-4.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "باب صلاة الضحى جـ1",
+  "video_id": "7BEYrADgao0",
+  "dauer_s": 1977,
+  "datei": "vortraege/035-1.md",
+  "rohdaten": "rohdaten/035-1.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "باب صلاة الضحى جـ2",
+  "video_id": "MCasJn6fc3g",
+  "dauer_s": 1803,
+  "datei": "vortraege/036-2.md",
+  "rohdaten": "rohdaten/036-2.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "باب ما جاء في صوم رسول الله صلى الله عليه وسلم جـ1",
+  "video_id": "fdrfNc6fNFA",
+  "dauer_s": 2561,
+  "datei": "vortraege/037-1.md",
+  "rohdaten": "rohdaten/037-1.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "باب ما جاء في صوم رسول الله صلى الله عليه وسلم جـ2",
+  "video_id": "lCXx8etdOyc",
+  "dauer_s": 1536,
+  "datei": "vortraege/038-2.md",
+  "rohdaten": "rohdaten/038-2.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "باب ما جاء في صوم رسول الله صلى الله عليه وسلم جـ3",
+  "video_id": "h-gE9GwqtIA",
+  "dauer_s": 2718,
+  "datei": "vortraege/039-3.md",
+  "rohdaten": "rohdaten/039-3.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "باب ما جاء في صفة قراءة رسول الله",
+  "video_id": "E8rr1GoYfy4",
+  "dauer_s": 2027,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "باب ما جاء في صفة قراءة رسول الله جـ2   باب ما جاء في بكاء رسول الله جـ1",
+  "video_id": "OIq1ZKkMb4I",
+  "dauer_s": 2167,
+  "datei": "vortraege/041-2-1.md",
+  "rohdaten": "rohdaten/041-2-1.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "باب ما جاء في بكاء رسول الله جـ2",
+  "video_id": "RIpsa1tbLyg",
+  "dauer_s": 2166,
+  "datei": "vortraege/042-2.md",
+  "rohdaten": "rohdaten/042-2.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "قسوة القلب أسبابها ونتائجها وعلاجها",
+  "video_id": "mdJ8ZXnLRI0",
+  "dauer_s": 2744,
+  "datei": "vortraege/043-vortrag.md",
+  "rohdaten": "rohdaten/043-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "قسوة القلب علاجها ذكر الموت",
+  "video_id": "ZY_SS2Yy_1g",
+  "dauer_s": 2016,
+  "datei": "vortraege/044-vortrag.md",
+  "rohdaten": "rohdaten/044-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "سوة القلب علاجها معاشرة الأبرار، حضور مجالس الوعظ والذكر، تدبر القرآن",
+  "video_id": "m9NZHGHCaD8",
+  "dauer_s": 2236,
+  "datei": "vortraege/045-vortrag.md",
+  "rohdaten": "rohdaten/045-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "سوة القلب قسوة القلب علاجها، الإكثار من ذكر الله عز وجل",
+  "video_id": "FZrA15yO82o",
+  "dauer_s": 2018,
+  "datei": "vortraege/046-vortrag.md",
+  "rohdaten": "rohdaten/046-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "قسوة القلب علاجها، عيادة المرضى والإحسان إلى اليتيم، ما جاء في بكاء رسول الله",
+  "video_id": "QhbxCQObYQM",
+  "dauer_s": 2536,
+  "datei": "vortraege/047-vortrag.md",
+  "rohdaten": "rohdaten/047-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "باب ما جاء في فراش رسول الله صلى الله عليه وسلم",
+  "video_id": "kgB2TqBPkOY",
+  "dauer_s": 3157,
+  "datei": "vortraege/048-vortrag.md",
+  "rohdaten": "rohdaten/048-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ1",
+  "video_id": "EOwDSGaU4Pc",
+  "dauer_s": 2462,
+  "datei": "vortraege/049-1.md",
+  "rohdaten": "rohdaten/049-1.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ2",
+  "video_id": "lHYCq7i3UBI",
+  "dauer_s": 2125,
+  "datei": "vortraege/050-2.md",
+  "rohdaten": "rohdaten/050-2.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ3",
+  "video_id": "sIw0OgXlpfk",
+  "dauer_s": 2243,
+  "datei": "vortraege/051-3.md",
+  "rohdaten": "rohdaten/051-3.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ4",
+  "video_id": "-TpV-yFaSzI",
+  "dauer_s": 1959,
+  "datei": "vortraege/052-4.md",
+  "rohdaten": "rohdaten/052-4.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ5",
+  "video_id": "KFo0vXRe45s",
+  "dauer_s": 1480,
+  "datei": "vortraege/053-5.md",
+  "rohdaten": "rohdaten/053-5.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ6",
+  "video_id": "fGvtvzX0iOU",
+  "dauer_s": 2248,
+  "datei": "vortraege/054-6.md",
+  "rohdaten": "rohdaten/054-6.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ7",
+  "video_id": "0iMKLlmy7oU",
+  "dauer_s": 2243,
+  "datei": "vortraege/055-7.md",
+  "rohdaten": "rohdaten/055-7.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ8",
+  "video_id": "_qblAtjKDhY",
+  "dauer_s": 2280,
+  "datei": "vortraege/056-8.md",
+  "rohdaten": "rohdaten/056-8.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ9",
+  "video_id": "61A7i9_bvE4",
+  "dauer_s": 1349,
+  "datei": "vortraege/057-9.md",
+  "rohdaten": "rohdaten/057-9.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ10",
+  "video_id": "WWBqE_9lB9c",
+  "dauer_s": 2421,
+  "datei": "vortraege/058-10.md",
+  "rohdaten": "rohdaten/058-10.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم جـ11",
+  "video_id": "feMuu54cj60",
+  "dauer_s": 2207,
+  "datei": "vortraege/059-11.md",
+  "rohdaten": "rohdaten/059-11.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "بابُ ما جاء في خُلُقِ رسول الله صلى الله عليه وسلم جـ1",
+  "video_id": "_MGEQ2HLE64",
+  "dauer_s": 2211,
+  "datei": "vortraege/060-1.md",
+  "rohdaten": "rohdaten/060-1.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "بابُ ما جاء في خُلُقِ رسول الله صلى الله عليه وسلم جـ2",
+  "video_id": "k3OQpZFPoL4",
+  "dauer_s": 2034,
+  "datei": "vortraege/061-2.md",
+  "rohdaten": "rohdaten/061-2.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "بابُ ما جاء في خُلُقِ رسول الله صلى الله عليه وسلم جـ3",
+  "video_id": "DbwulC9wQm8",
+  "dauer_s": 1926,
+  "datei": "vortraege/062-3.md",
+  "rohdaten": "rohdaten/062-3.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "بابُ ما جاء في خُلُقِ رسول الله صلى الله عليه وسلم جـ4",
+  "video_id": "ahr5-QiHqLc",
+  "dauer_s": 1881,
+  "datei": "vortraege/063-4.md",
+  "rohdaten": "rohdaten/063-4.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "بابُ ما جاء في خُلُقِ رسول الله صلى الله عليه وسلم جـ5",
+  "video_id": "LoSEvVmjh2Y",
+  "dauer_s": 1997,
+  "datei": "vortraege/064-5.md",
+  "rohdaten": "rohdaten/064-5.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "بابُ ما جاء في حياء رسول الله صلى الله عليه وسلم",
+  "video_id": "CtXJkZNankg",
+  "dauer_s": 2183,
+  "datei": "vortraege/065-vortrag.md",
+  "rohdaten": "rohdaten/065-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "بابُ ما جاء في حجامة رسول الله صلى الله عليه وسلم",
+  "video_id": "VFXWc_FjN-I",
+  "dauer_s": 1884,
+  "datei": "vortraege/066-vortrag.md",
+  "rohdaten": "rohdaten/066-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "شرح حديث سبعون ألفاً لا حساب عليهم ولا عذاب",
+  "video_id": "v5vRboj9h8E",
+  "dauer_s": 1893,
+  "datei": "vortraege/067-vortrag.md",
+  "rohdaten": "rohdaten/067-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "باب ما جاء في عَيش النبي صلى الله عليه وسلم جـ1",
+  "video_id": "QsQSeo4Y4HI",
+  "dauer_s": 1169,
+  "datei": "vortraege/068-1.md",
+  "rohdaten": "rohdaten/068-1.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "باب ما جاء في عَيش النبي صلى الله عليه وسلم جـ2",
+  "video_id": "Z7m7iQm1ZFk",
+  "dauer_s": 1755,
+  "datei": "vortraege/069-2.md",
+  "rohdaten": "rohdaten/069-2.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "باب ما جاء في عَيش النبي صلى الله عليه وسلم جـ3",
+  "video_id": "eAPVFp3CRpM",
+  "dauer_s": 1943,
+  "datei": "vortraege/070-3.md",
+  "rohdaten": "rohdaten/070-3.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "باب ما جاء في وفاة النبي صلى الله عليه وسلم",
+  "video_id": "UznCh8DkxQM",
+  "dauer_s": 1895,
+  "datei": "vortraege/071-vortrag.md",
+  "rohdaten": "rohdaten/071-vortrag.json",
+  "sammeldatei": "lesen/071-072.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "الدرس الأخير   خاتمة في إتباع سنة المصطفى صلى الله عليه وسلم",
+  "video_id": "l_4dMgeqBZk",
+  "dauer_s": 1936,
+  "datei": "vortraege/072-vortrag.md",
+  "rohdaten": "rohdaten/072-vortrag.json",
+  "sammeldatei": "lesen/071-072.md"
+ }
+]

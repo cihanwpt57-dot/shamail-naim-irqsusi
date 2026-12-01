@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\shamail-irqsusi\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\shamail-irqsusi\\repo",
+ "reihe": "الشمائل المحمدية والخصال المصطفوية للترمذي (Tirmidhi's Shama'il, Arabisch)",
+ "sprecher": "المحدث الشيخ نعيم العرقسوسي (Shaykh Na'im al-Irqsusi)",
+ "sprache": "ar",
+ "gruppe": 10,
+ "titel_weg": "^\\d+\\s+|\\s+الشمائل المحمدية\\s*$"
+}
