@@ -8,7 +8,7 @@ Die Vorträge 43–47 behandeln zwischendurch das Thema „قسوة القلب�
 
 - **72 Vorträge, rund 47.1 Stunden Audio (vollständig)**
 - Transkribiert mit faster-whisper **large-v3** (Arabisch), November 2026
-- Nur für den privaten Gebrauch. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
+- Inoffizielle, automatisch erzeugte Transkripte zum Studium. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
 
 ## Aufbau
 
